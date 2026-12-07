@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { business } from "@/lib/business";
-import { thanksgiving } from "@/lib/seasonal";
+import { christmas } from "@/lib/seasonal";
 import { HarvestBackdrop } from "@/components/harvest-accents";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/motion";
 
 export function CtaBand({
-  title = thanksgiving.ctaLead,
+  title = christmas.ctaLead,
   subtitle = `Call, text, or request your free estimate — plus ${business.firstVisitOffer.toLowerCase()} your ${business.firstVisitOfferDetail}. Serving ${business.primaryGeoPhrase}.`,
 }: {
   title?: string;

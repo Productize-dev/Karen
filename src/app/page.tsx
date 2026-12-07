@@ -10,7 +10,7 @@ import { HomeHero } from "@/components/home-hero";
 import { JsonLd } from "@/components/json-ld";
 import { ServiceCards } from "@/components/service-cards";
 import { AreaLinks } from "@/components/area-links";
-import { ThanksgivingSection } from "@/components/thanksgiving-section";
+import { ChristmasSection } from "@/components/christmas-section";
 import { WorkGallery } from "@/components/work-gallery";
 import { Button } from "@/components/ui/button";
 import { CountUp, GoldRule, Reveal, Stagger, StaggerItem } from "@/components/motion";
@@ -225,7 +225,7 @@ export default function HomePage() {
       </section>
 
       <BeforeAfterSection />
-      <ThanksgivingSection />
+      <ChristmasSection />
       <WorkGallery />
       <FeaturedVideo />
       <FacebookFeed />

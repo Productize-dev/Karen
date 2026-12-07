@@ -93,20 +93,16 @@ export const galleryImages: GalleryImage[] = [
 
 export const heroImages = [
   {
-    src: "/work/living-kitchen.jpg",
-    alt: "Bright, freshly cleaned living room and kitchen",
-  },
-  {
-    src: "/work/living-suite.jpg",
-    alt: "Freshly cleaned open living suite ready for guests",
-  },
-  {
     src: "/work/bedroom-master.jpg",
     alt: "Master bedroom with crisp linens after cleaning",
   },
   {
-    src: "/work/kitchen-clean.jpg",
-    alt: "Spotless kitchen counters and range after cleaning",
+    src: "/work/living-kitchen.jpg",
+    alt: "Bright, freshly cleaned living room and kitchen",
+  },
+  {
+    src: "/work/bedroom-guest.jpg",
+    alt: "Guest bedroom with twin beds after turnover cleaning",
   },
   {
     src: "/work/bedroom-green.jpg",

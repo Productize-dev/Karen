@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { business } from "@/lib/business";
-import { thanksgiving } from "@/lib/seasonal";
+import { christmas } from "@/lib/seasonal";
 import { services } from "@/lib/services";
 import { getTopCities } from "@/lib/areas";
 export function SiteFooter() {
@@ -10,9 +10,9 @@ export function SiteFooter() {
   return (
     <footer className="mt-auto border-t border-border bg-secondary text-ink">
       <div className="h-1 bg-cranberry" aria-hidden />
-      {thanksgiving.active ? (
+      {christmas.active ? (
         <p className="border-b border-border bg-cream px-4 py-3 text-center text-sm text-maple">
-          {thanksgiving.footerNote}
+          {christmas.footerNote}
         </p>
       ) : null}
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 md:grid-cols-4">

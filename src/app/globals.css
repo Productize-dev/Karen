@@ -59,48 +59,48 @@
 }
 
 :root {
-  /* Thanksgiving harvest palette — layered on Grace Living gold */
-  --cream: #faf3e6;
-  --ink: #1a120e;
-  --gold: #c9893a;
-  --gold-light: #e8c48a;
-  --gold-dark: #8f5a28;
-  --cranberry: #8f2f2b;
-  --maple: #c45c26;
-  --sage: #5c6b4a;
-  --harvest: #d4a04a;
-  --background: #faf3e6;
-  --foreground: #1a120e;
-  --card: #fff8ee;
-  --card-foreground: #1a120e;
-  --popover: #fff8ee;
-  --popover-foreground: #1a120e;
-  --primary: #1a120e;
-  --primary-foreground: #faf3e6;
-  --secondary: #f0e2cf;
-  --secondary-foreground: #1a120e;
-  --muted: #efe0cb;
-  --muted-foreground: #6a5748;
-  --accent: #c9893a;
-  --accent-foreground: #1a120e;
+  /* Christmas season — snow white, cranberry, evergreen */
+  --cream: #fbfcfe;
+  --ink: #1c2430;
+  --gold: #b8954a;
+  --gold-light: #e6d5a8;
+  --gold-dark: #8a6e35;
+  --cranberry: #a31f28;
+  --maple: #2f5d4a;
+  --sage: #4a6b5c;
+  --harvest: #c4a35a;
+  --background: #fbfcfe;
+  --foreground: #1c2430;
+  --card: #ffffff;
+  --card-foreground: #1c2430;
+  --popover: #ffffff;
+  --popover-foreground: #1c2430;
+  --primary: #1c2430;
+  --primary-foreground: #fbfcfe;
+  --secondary: #eef2f6;
+  --secondary-foreground: #1c2430;
+  --muted: #e8edf3;
+  --muted-foreground: #5c6b7a;
+  --accent: #b8954a;
+  --accent-foreground: #1c2430;
   --destructive: oklch(0.577 0.245 27.325);
-  --border: #e4d2bc;
-  --input: #e4d2bc;
-  --ring: #c9893a;
-  --chart-1: #c9893a;
-  --chart-2: #8f2f2b;
-  --chart-3: #5c6b4a;
-  --chart-4: #c45c26;
-  --chart-5: #8f5a28;
+  --border: #dce3eb;
+  --input: #dce3eb;
+  --ring: #a31f28;
+  --chart-1: #b8954a;
+  --chart-2: #a31f28;
+  --chart-3: #2f5d4a;
+  --chart-4: #4a6b5c;
+  --chart-5: #8a6e35;
   --radius: 0.5rem;
-  --sidebar: #faf3e6;
-  --sidebar-foreground: #1a120e;
-  --sidebar-primary: #1a120e;
-  --sidebar-primary-foreground: #faf3e6;
-  --sidebar-accent: #f0e2cf;
-  --sidebar-accent-foreground: #1a120e;
-  --sidebar-border: #e4d2bc;
-  --sidebar-ring: #c9893a;
+  --sidebar: #fbfcfe;
+  --sidebar-foreground: #1c2430;
+  --sidebar-primary: #1c2430;
+  --sidebar-primary-foreground: #fbfcfe;
+  --sidebar-accent: #eef2f6;
+  --sidebar-accent-foreground: #1c2430;
+  --sidebar-border: #dce3eb;
+  --sidebar-ring: #a31f28;
 }
 
 @layer base {
@@ -274,12 +274,33 @@
   }
 }
 
+@keyframes snowfall {
+  0% {
+    transform: translate3d(0, -12%, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.55;
+  }
+  88% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translate3d(12px, 110vh, 0) rotate(160deg);
+    opacity: 0;
+  }
+}
+
 @utility animate-ken-burns {
   animation: ken-burns 18s ease-out forwards;
 }
 
 @utility animate-float-soft {
   animation: float-soft 5s ease-in-out infinite;
+}
+
+@utility animate-snowfall {
+  animation: snowfall linear infinite;
 }
 
 @utility link-underline {
@@ -302,11 +323,16 @@
   .motion-safe\:animate-float-soft {
     animation: float-soft 5s ease-in-out infinite;
   }
+
+  .motion-safe\:animate-snowfall {
+    animation: snowfall linear infinite;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .animate-ken-burns,
   .animate-float-soft,
+  .animate-snowfall,
   .animate-shine,
   .animate-fade-up,
   .animate-fade-up-delay,

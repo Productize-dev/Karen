@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { business } from "@/lib/business";
-import { thanksgiving } from "@/lib/seasonal";
+import { christmas } from "@/lib/seasonal";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -86,17 +86,17 @@ export function SiteHeader() {
     <header
       className={cn(
         "sticky top-0 z-50 border-b border-border/80 bg-cream/90 backdrop-blur-md transition-shadow duration-300",
-        scrolled && "shadow-[0_12px_40px_-20px_rgba(154,123,60,0.25)]"
+        scrolled && "shadow-[0_12px_40px_-20px_rgba(28,36,48,0.12)]"
       )}
     >
-      {thanksgiving.active ? (
+      {christmas.active ? (
         <div className="border-b border-cranberry/40 bg-cranberry text-cream">
           <div className="mx-auto flex max-w-6xl items-center justify-center px-4 py-2.5 text-center text-xs sm:text-sm">
             <p className="hidden font-medium tracking-wide sm:block">
-              {thanksgiving.banner}
+              {christmas.banner}
             </p>
             <p className="font-medium tracking-wide sm:hidden">
-              {thanksgiving.bannerShort}
+              {christmas.bannerShort}
             </p>
           </div>
         </div>

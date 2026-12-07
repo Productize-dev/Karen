@@ -4,9 +4,9 @@ import Link from "next/link";
 import { useRef, useState } from "react";
 import { Play } from "lucide-react";
 import { business } from "@/lib/business";
-import { thanksgiving } from "@/lib/seasonal";
+import { christmas } from "@/lib/seasonal";
 import { featuredVideo } from "@/lib/work";
-import { MapleLeaf } from "@/components/harvest-accents";
+import { Snowflake } from "@/components/harvest-accents";
 import { Button } from "@/components/ui/button";
 import { GoldRule, Reveal } from "@/components/motion";
 import { cn } from "@/lib/utils";
@@ -26,11 +26,11 @@ export function FeaturedVideo() {
     <section className="relative overflow-hidden border-y border-border bg-ink py-16 text-cream md:py-24">
       <div className="absolute inset-x-0 top-0 h-1 bg-cranberry" aria-hidden />
       <div className="pointer-events-none absolute inset-0 opacity-40">
-        <MapleLeaf
+        <Snowflake
           tone="gold"
           className="absolute left-[8%] top-16 size-20 opacity-30 motion-safe:animate-float-soft md:size-28"
         />
-        <MapleLeaf
+        <Snowflake
           tone="cranberry"
           className="absolute right-[10%] bottom-20 size-16 rotate-12 opacity-35 motion-safe:animate-float-soft md:size-24"
         />
@@ -39,7 +39,7 @@ export function FeaturedVideo() {
       <div className="relative mx-auto max-w-6xl px-4">
         <Reveal className="mb-10 text-center">
           <p className="text-sm uppercase tracking-[0.22em] text-harvest">
-            {thanksgiving.videoEyebrow}
+            {christmas.videoEyebrow}
           </p>
           <h2 className="mt-3 font-heading text-4xl text-cream md:text-5xl lg:text-6xl">
             {featuredVideo.title}
@@ -51,7 +51,7 @@ export function FeaturedVideo() {
         </Reveal>
 
         <Reveal delay={0.08}>
-          <div className="relative mx-auto w-full max-w-[420px] overflow-hidden border border-maple/45 bg-black shadow-[0_30px_80px_-40px_rgba(196,92,38,0.55)] md:max-w-[480px]">
+          <div className="relative mx-auto w-full max-w-[420px] overflow-hidden border border-cream/20 bg-black shadow-[0_30px_80px_-40px_rgba(163,31,40,0.45)] md:max-w-[480px]">
             <div className="relative aspect-[9/16] w-full">
               <video
                 ref={videoRef}

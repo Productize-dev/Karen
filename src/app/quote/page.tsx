@@ -1,10 +1,10 @@
 import { Breadcrumbs } from "@/components/breadcrumbs";
-import { MapleLeaf } from "@/components/harvest-accents";
+import { Snowflake } from "@/components/harvest-accents";
 import { JsonLd } from "@/components/json-ld";
 import { GoldRule, Reveal } from "@/components/motion";
 import { QuoteForm } from "@/components/quote-form";
 import { business } from "@/lib/business";
-import { thanksgiving } from "@/lib/seasonal";
+import { christmas } from "@/lib/seasonal";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 import { breadcrumbItems, createMetadata } from "@/lib/seo";
 
@@ -32,12 +32,12 @@ export default function QuotePage() {
         <Reveal>
           <Breadcrumbs items={crumbs} />
           <div className="relative mt-6 text-center md:text-left">
-            <MapleLeaf
-              tone="maple"
+            <Snowflake
+              tone="sage"
               className="absolute -right-2 -top-4 size-14 opacity-20 md:size-20"
             />
             <p className="text-sm uppercase tracking-[0.22em] text-maple">
-              {thanksgiving.eyebrow}
+              {christmas.eyebrow}
             </p>
             <p className="mt-3 font-heading text-6xl leading-none tracking-tight text-cranberry sm:text-7xl md:text-8xl">
               {business.firstVisitOffer}
@@ -49,7 +49,7 @@ export default function QuotePage() {
               {title}
             </h1>
             <p className="mt-5 text-base text-muted-foreground md:text-lg">
-              {thanksgiving.quoteNote} Prefer to talk now? Call or text{" "}
+              {christmas.quoteNote} Prefer to talk now? Call or text{" "}
               <a href={business.phoneHref} className="font-medium text-cranberry">
                 {business.phoneDisplay}
               </a>
