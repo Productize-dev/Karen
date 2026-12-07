@@ -91,10 +91,28 @@ export const galleryImages: GalleryImage[] = [
   },
 ];
 
-export const heroImage = {
-  src: "/work/living-kitchen.jpg",
-  alt: "Bright, freshly cleaned living room and kitchen",
-} as const;
+export const heroImages = [
+  {
+    src: "/work/living-kitchen.jpg",
+    alt: "Bright, freshly cleaned living room and kitchen",
+  },
+  {
+    src: "/work/living-suite.jpg",
+    alt: "Freshly cleaned open living suite ready for guests",
+  },
+  {
+    src: "/work/bedroom-master.jpg",
+    alt: "Master bedroom with crisp linens after cleaning",
+  },
+  {
+    src: "/work/kitchen-clean.jpg",
+    alt: "Spotless kitchen counters and range after cleaning",
+  },
+  {
+    src: "/work/bedroom-green.jpg",
+    alt: "Bedroom with vacuum lines after professional service",
+  },
+] as const;
 
 export const aboutImage = {
   src: "/work/bedroom-master.jpg",

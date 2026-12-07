@@ -1,25 +1,55 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import { business } from "@/lib/business";
 import { thanksgiving } from "@/lib/seasonal";
-import { heroImage } from "@/lib/work";
+import { heroImages } from "@/lib/work";
 import { MapleLeaf } from "@/components/harvest-accents";
 import { Button } from "@/components/ui/button";
 
+const SLIDE_MS = 5500;
+
 export function HomeHero() {
+  const [active, setActive] = useState(0);
+
+  useEffect(() => {
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    if (reduceMotion || heroImages.length < 2) return;
+
+    const id = window.setInterval(() => {
+      setActive((current) => (current + 1) % heroImages.length);
+    }, SLIDE_MS);
+
+    return () => window.clearInterval(id);
+  }, []);
+
   return (
     <section className="relative min-h-[min(88vh,920px)] overflow-hidden bg-cream">
-      <div className="absolute inset-0">
-        <Image
-          src={heroImage.src}
-          alt={heroImage.alt}
-          fill
-          priority
-          fetchPriority="high"
-          quality={65}
-          className="object-cover object-right motion-safe:animate-ken-burns"
-          sizes="100vw"
-        />
+      <div className="absolute inset-0" aria-hidden>
+        {heroImages.map((image, index) => {
+          const isActive = index === active;
+          return (
+            <Image
+              key={image.src}
+              src={image.src}
+              alt=""
+              fill
+              priority={index === 0}
+              fetchPriority={index === 0 ? "high" : "auto"}
+              quality={65}
+              className={`object-cover object-right transition-opacity duration-1000 ease-out ${
+                isActive
+                  ? "opacity-100 motion-safe:animate-ken-burns"
+                  : "opacity-0"
+              }`}
+              sizes="100vw"
+            />
+          );
+        })}
         {/* Solid cream for copy — leaves the photo open on the right */}
         <div className="absolute inset-y-0 left-0 w-full bg-cream/88 md:w-[54%] md:bg-cream/94" />
         <div className="absolute inset-y-0 left-[54%] hidden w-[10%] bg-cream/50 md:block" />
